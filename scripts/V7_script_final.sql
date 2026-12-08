@@ -1,6 +1,6 @@
 DROP DATABASE IF EXISTS sax_bd;
-CREATE DATABASE IF NOT EXISTS sax_bd;
 
+CREATE DATABASE IF NOT EXISTS sax_bd
 CHARACTER SET utf8mb4
 COLLATE utf8mb4_unicode_ci;
 
@@ -8,6 +8,8 @@ USE sax_bd;
 SELECT *
 FROM mysql.user;
 -- class app
+
+SET NAMES utf8mb4;
 
 CREATE TABLE professor (
     id INT AUTO_INCREMENT PRIMARY KEY,
